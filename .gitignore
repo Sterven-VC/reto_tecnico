@@ -1,0 +1,21 @@
+# Credenciales
+.env
+.streamlit/secrets.toml
+
+# Datos de la operación
+data/
+*.parquet
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Editores y sistema
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+.claude/
